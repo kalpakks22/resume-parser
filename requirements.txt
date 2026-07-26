@@ -1,0 +1,13 @@
+langchain
+langchain-openai
+langchain-anthropic
+langchain-ollama
+langchain-huggingface
+langchain-community
+faiss-cpu
+pypdf
+gradio
+python-dotenv
+pydantic-settings
+chromadb
+openai
